@@ -42,18 +42,18 @@ const joseph = {
       <p><code>React Native</code> <code>Expo</code> <code>Firebase</code> <code>Cloud Functions</code> · <b>64 tests</b>, including a full simulated game</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/josephmeadowcroft/sherpa">Sherpa</a></h3>
-      <sub>🤖 AI career assistant · Google AI Student Hackathon 2026 · Team of 6</sub>
-      <p>Built and shipped in a single day at Google's London office, after being selected as one of ~50 students from ~1,000 applicants. I built the CV analysis, application tracking and next-step recommendation features, then pitched the app to senior Google engineers.</p>
-      <p><code>TypeScript</code> <code>React</code> <code>Vite</code> <code>Express</code> <code>Gemini API</code> <code>Firebase</code></p>
+      <h3><a href="https://github.com/diyon-k/css-gamejam2026">BLINK</a> 🏆</h3>
+      <sub>🎮 Webcam-controlled horror game · Bristol CSS Game Jam 2026 · Team of 3</sub>
+      <p><b>Won Best Overall and the Trackr Innovation Award.</b> Your real blinks skip the game world forward: a Python sidecar detects blinks with MediaPipe and OpenCV and streams them to Unity over UDP at 30 Hz. Built in 24 hours.</p>
+      <p><code>Unity</code> <code>C#</code> <code>Python</code> <code>MediaPipe</code> <code>OpenCV</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>BLINK 🏆</h3>
-      <sub>🎮 Webcam-controlled horror game · Bristol CSS Game Jam 2026 · Team of 3</sub>
-      <p><b>Won Best Overall and the Trackr Innovation Award.</b> Your real blinks skip the game world forward: a Python sidecar detects blinks with MediaPipe and OpenCV and streams them to Unity over UDP at 30 Hz. Built in 24 hours.</p>
-      <p><code>Unity</code> <code>C#</code> <code>Python</code> <code>MediaPipe</code> <code>OpenCV</code></p>
+      <h3><a href="https://github.com/josephmeadowcroft/sherpa">Sherpa</a></h3>
+      <sub>🤖 AI career assistant · Google AI Student Hackathon 2026 · Team of 6</sub>
+      <p>Built and shipped in a single day at Google's London office, after being selected as one of ~50 students from ~1,000 applicants. I built the CV analysis, application tracking and next-step recommendation features, then pitched the app to senior Google engineers.</p>
+      <p><code>TypeScript</code> <code>React</code> <code>Vite</code> <code>Express</code> <code>Gemini API</code> <code>Firebase</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>Game of Life: Parallel &amp; Distributed</h3>
