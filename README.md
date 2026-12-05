@@ -1,10 +1,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Joseph Meadowcroft — Full-stack & mobile engineer, CS @ University of Bristol" src="assets/banner-light.svg" width="100%">
+  <img alt="Joseph Meadowcroft - Full-stack & mobile engineer, CS @ University of Bristol" src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1200&color=14B8A6&center=true&vCenter=true&width=620&lines=Full-stack+%26+mobile+engineer;Shipping+React+Native+apps+to+iOS+%26+Android;CS+%40+University+of+Bristol+%C2%B7+1st-class+average;Looking+for+SWE+internships+%E2%80%94+summer+2027" alt="Full-stack & mobile engineer · Shipping React Native apps to iOS & Android · CS @ University of Bristol · Looking for SWE internships, summer 2027"></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1200&color=14B8A6&center=true&vCenter=true&width=620&lines=Full-stack+%26+mobile+engineer;CS+%40+University+of+Bristol+%C2%B7+1st-class+average;Looking+for+SWE+internships+%E2%80%94+summer+2027" alt="Full-stack & mobile engineer · CS @ University of Bristol · Looking for SWE internships, Summer 2027"></a>
 </p>
 
 <p align="center">
@@ -15,9 +15,7 @@
 
 ## Hi, I'm Joseph 👋
 
-I'm a penultimate-year Computer Science student at the **University of Bristol** who builds full-stack and mobile apps end to end. I like real-time problems that have to *feel* simple to the person using them. My current solo project, **Assassins**, keeps every player's phone in sync through a transaction-guarded Firestore state machine.
-
-Alongside my degree I review AI-generated code at **DataAnnotation**, which has made me fussy about correctness, readability and tests. I use AI tools every day, and I check what they produce.
+I'm a second-year Computer Science student at the **University of Bristol** who builds full-stack and mobile apps end to end. I like real-time problems that have to *feel* simple to the person using them. Alongside my degree I review AI-generated code at **DataAnnotation**, which has taught me about correctness, readability and tests.
 
 🔭 **Open to:** software engineering internships, June–September 2027
 
@@ -25,24 +23,11 @@ Alongside my degree I review AI-generated code at **DataAnnotation**, which has 
 const joseph = {
   studying:   "BSc Computer Science @ University of Bristol (1st-class average)",
   location:   "London, UK",
-  building:   "Assassins: a real-time multiplayer game for iOS & Android",
   languages:  ["TypeScript", "JavaScript", "Python", "Java", "Go", "C#"],
   stack:      ["React", "React Native", "Expo", "Vite", "Tailwind", "Firebase", "AWS"],
   thisYear:   ["Algorithms & Data", "Computer Systems", "Programming Languages & Computation"],
-  offKeyboard: ["producing house & UKG", "DJing club nights", "tutoring GCSE & A Level maths"],
 } as const;
 ```
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-## 🛠️ Tech stack
-
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,go,cs,html,css,react,vite,tailwind,nodejs,express,firebase,aws,unity,git,bash&perline=9&theme=dark">
-    <img alt="TypeScript, JavaScript, Python, Java, Go, C#, HTML, CSS, React, Vite, Tailwind, Node.js, Express, Firebase, AWS, Unity, Git, Bash" src="https://skillicons.dev/icons?i=ts,js,py,java,go,cs,html,css,react,vite,tailwind,nodejs,express,firebase,aws,unity,git,bash&perline=9&theme=light">
-  </picture>
-</p>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -109,11 +94,5 @@ _The first update appears once the GitHub Action has run._
 <!--RECENT_ACTIVITY:END-->
 
 <sub>This section is refreshed every 6 hours by a small GitHub Action I wrote: <a href="scripts/update_activity.py"><code>scripts/update_activity.py</code></a>.</sub>
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-## 🎧 Off the keyboard
-
-I produce my own house and UKG tracks and vocal remixes, and I DJ and organise club nights. Several have sold out, and I've played for crowds of 300+. I've also tutored GCSE and A Level Maths and Science since 2023, so explaining technical ideas clearly is something I've practised a lot.
 
 <p align="center"><sub>The banner and dividers are hand-made SVGs, and the activity feed is a homemade Action. Everything is in this repo.</sub></p>
