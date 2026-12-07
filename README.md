@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Joseph Meadowcroft - Full-stack & mobile engineer, CS @ University of Bristol" src="assets/banner-light.svg" width="100%">
+  <img alt="Joseph Meadowcroft - Software Engineer, CS @ University of Bristol" src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p align="center">
